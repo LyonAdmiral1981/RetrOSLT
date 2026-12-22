@@ -85,4 +85,4 @@ same submodule.
 
 Microsoft's code is Copyright Microsoft Corporation, MIT License (see
 upstream/msdos/LICENSE). RetrOS/LT's own files are Copyright The Lyon
-Mountain Company, Republic Lyon Mountain Corporation 2026.
+Mountain Company 2026.
