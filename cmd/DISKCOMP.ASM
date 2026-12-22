@@ -7,7 +7,7 @@
 ; compares a track at a time through the ROM BIOS, as many tracks as memory
 ; holds at once, with one drive or two, and names each track that differs.
 ; /1 compares only the first side; /8 only eight sectors a track.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

@@ -14,7 +14,7 @@
 ;       =nh  =nl        screen mode 0-6; 7 wraps (h) or not (l) at the end
 ;       k;"string";...p reassign a key (0;s for an extended key)
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     0

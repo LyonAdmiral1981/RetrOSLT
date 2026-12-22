@@ -10,7 +10,7 @@
 ; its callers in Microsoft's modules expect; the comments at those calls
 ; are the specification.
 ;
-; Copyright (c) 2026 Republic Lyon Mountain Corporation.  MIT License.
+; Copyright (c) 2026 The Lyon Mountain Company.  MIT License.
 ;
 	.RADIX	10
 

@@ -2,7 +2,7 @@ THE RETROS/LT LICENSE
 Version 1.0, November 2026
 
 The Lyon Mountain Company
-Republic Lyon Mountain Corporation
+Innovation. Elevated.
 P.O. Box 290, Lyon Mountain, New York 12952 USA
 
 Please read this license before installing or using RetrOS/LT. By
@@ -16,13 +16,12 @@ owns RetrOS/LT and all copies of it, and keeps all rights not
 expressly granted to you in this license.
 
 "RetrOS/LT" means the RetrOS/LT operating system for the IBM Personal
-Computer and Personal Computer XT, as The Lyon Mountain Company supplies
-it: the files on its diskettes, the RetrOS/LT guides, and any updates The
-Lyon Mountain Company provides to you.
-"The Lyon Mountain Company" means The Lyon Mountain Company, Republic
-Lyon Mountain Corporation. "You" means the person or organization that
-obtained the license. A "computer" means one computer, with one system
-board.
+Computer and Personal Computer XT, as The Lyon Mountain Company supplies it:
+the files on its diskettes, the RetrOS/LT guides, and any updates The Lyon
+Mountain Company provides to you. "The Lyon Mountain Company" means The Lyon
+Mountain Company of Lyon Mountain, New York. "You" means the person or
+organization that obtained the license. A "computer" means one computer,
+with one system board.
 
 2. THE MICROSOFT CODE
 
@@ -111,5 +110,4 @@ Mountain Company about RetrOS/LT, and can be changed only in writing
 signed by The Lyon Mountain Company. If any part of it is held
 unenforceable, the rest remains in effect.
 
-Copyright 2026 The Lyon Mountain Company, Republic Lyon Mountain
-Corporation. All rights reserved.
+Copyright 2026 The Lyon Mountain Company. All rights reserved.

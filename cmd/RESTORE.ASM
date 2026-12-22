@@ -10,7 +10,7 @@
 ; asks before replacing a file that is read-only or has changed since it
 ; was backed up. Exit codes: 0 done, 1 nothing to restore, 3 stopped with
 ; Ctrl-Break, 4 an error.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

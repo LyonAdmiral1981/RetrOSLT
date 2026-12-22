@@ -9,7 +9,7 @@
 ; INT 25h and 26h (absolute disk reads and writes). Its resident part is laid
 ; out as IBM's: the drive table at offset 103h and the INT 21h handler at
 ; 122h, where PC DOS 2's FORMAT looks to see whether ASSIGN is in use.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

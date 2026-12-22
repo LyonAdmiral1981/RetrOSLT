@@ -6,7 +6,7 @@
 ; sector at 0000:7C00, and jumps to it with DL = 80h and DS:SI pointing to
 ; the partition's entry, as the IBM PC XT's fixed disk startup expects.
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     0600h

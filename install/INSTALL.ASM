@@ -1,5 +1,5 @@
 ; RetrOS/LT Install
-; (C) Copyright Republic Lyon Mountain Corporation 2026
+; (C) Copyright The Lyon Mountain Company 2026
 ;
 ; Installs RetrOS/LT from its two diskettes, the DOS diskette and the
 ; Supplemental Programs diskette, onto the first fixed disk of an IBM PC or

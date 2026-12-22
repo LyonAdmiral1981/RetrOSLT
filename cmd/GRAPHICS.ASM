@@ -10,7 +10,7 @@
 ; 640x200 one dot for a dot, 320x200 two by two dots for a dot, in four
 ; shades for the four colors. The status byte at 0050:0000 is kept as the
 ; ROM keeps it: 1 while printing, 0 when done, 0FFh after an error.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

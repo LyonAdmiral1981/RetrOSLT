@@ -7,7 +7,7 @@
 ; a DOS partition (type 01h, 12-bit FAT) of up to 65,535 sectors, the master
 ; boot record written with each change, and a restart when it is done.
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h
@@ -851,7 +851,7 @@ bestcount dw    0
 runfirst dw     0
 
 m_title db      "            RetrOS/LT Fixed Disk Setup Program Version 1.00",CR,LF
-        db      "        (C) Copyright Republic Lyon Mountain Corporation 2026",CR,LF,LF,0
+        db      "             (C) Copyright The Lyon Mountain Company 2026",CR,LF,LF,0
 m_options db    "                              FDISK Options",CR,LF,LF
         db      "Current Fixed Disk Drive: ",0
 m_choose db     CR,LF,LF,"Choose one of the following:",CR,LF,LF

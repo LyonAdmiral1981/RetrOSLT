@@ -12,7 +12,7 @@
 ;       /1  one side                 /8  8 sectors a track (DOS 1 formats)
 ;       /B  8 sectors, with room left for the system to be put on later
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
 CODE    SEGMENT PUBLIC 'CODE'
         ASSUME  CS:CODE,DS:CODE,ES:CODE

@@ -7,7 +7,7 @@
 ; a track at a time through the ROM BIOS, as many tracks as memory holds at
 ; once, with one drive or two, and formats the target as it goes if it is
 ; not formatted in the same way. /1 copies only the first side.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

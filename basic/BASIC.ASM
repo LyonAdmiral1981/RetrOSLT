@@ -6,7 +6,7 @@
 ; BASIC looks there first and then in each directory of PATH, as
 ; COMMAND.COM does.  BASIC /ROM (Cassette BASIC) is handled by BASICA.
 ;
-; Copyright (c) 2026 Republic Lyon Mountain Corporation.  MIT License.
+; Copyright (c) 2026 The Lyon Mountain Company.  MIT License.
 
         cpu     8086
         org     100h

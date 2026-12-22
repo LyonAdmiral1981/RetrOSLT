@@ -1,6 +1,6 @@
 ; BR.INC -- what BACKUP and RESTORE share: the 2.x backup format, messages
 ; and small helpers.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 ;
 ; A backup diskette holds BACKUPID.@@@ in its root directory, 128 bytes:
 ;       0       0FFh on the last diskette of the set, 0 before it

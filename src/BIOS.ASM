@@ -18,7 +18,7 @@
 ; and loads RETDOS.COM, sets up the drivers and jumps to SYSINIT; everything
 ; from INIT on is then given back.
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         .xlist
         INCLUDE DEVSYM.ASM

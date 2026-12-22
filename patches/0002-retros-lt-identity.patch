@@ -32,7 +32,7 @@ diff -ru b/UINIT.ASM c/UINIT.ASM
 -HEADER  DB      13,10,13,10,"TeleVideo Personal Computer DOS Vers. 2.11",13,10
 -        DB      "(C) Copyright TeleVideo Systems, Inc. 1983",13,10
 +HEADER  DB      13,10,13,10,"RetrOS/LT Version 1.0",13,10
-+        DB      "(C) Copyright Republic Lyon Mountain Corporation 2026",13,10
++        DB      "(C) Copyright The Lyon Mountain Company 2026",13,10
  	DB	"(C) Copyright Microsoft Corp. 1981, 1982, 1983",13,10,"$"
          ENDIF
  

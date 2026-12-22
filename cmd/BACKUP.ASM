@@ -10,7 +10,7 @@
 ; /D only files changed on or after the date. A file too big for what is
 ; left on a diskette goes on in the next. Exit codes: 0 done, 1 nothing to
 ; back up, 3 stopped with Ctrl-Break, 4 an error.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

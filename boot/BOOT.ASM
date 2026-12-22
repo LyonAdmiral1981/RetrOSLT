@@ -11,7 +11,7 @@
 ; does not say which drive it started from, so a diskette is taken to be
 ; drive 0, and a volume whose media byte is F8h the first fixed disk.
 ;
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     7C00h

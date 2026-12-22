@@ -4,7 +4,7 @@
 ;       TREE [d:] [/F]
 ;
 ; Written for RetrOS/LT to behave as PC DOS 2.10's TREE does.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

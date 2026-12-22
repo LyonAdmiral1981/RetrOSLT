@@ -7,7 +7,7 @@
 ; only a drive or path, or name the files with global characters, as COPY's
 ; does; at most ten differences are shown for a pair; and at the end it
 ; asks whether to compare more.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

@@ -11,7 +11,7 @@
 ; Written for RetrOS/LT to behave as PC DOS 2.10's MODE does. The first use
 ; that needs it (P, =COMm, or a shift) leaves a small resident part, which
 ; later uses of MODE find and change.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
         cpu     8086
         org     100h

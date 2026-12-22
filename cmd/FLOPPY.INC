@@ -1,6 +1,6 @@
 ; FLOPPY.INC -- diskette routines shared by DISKCOPY and DISKCOMP, which
 ; work through the ROM BIOS, a track at a time, as PC DOS 2.10's do.
-; Copyright The Lyon Mountain Company, Republic Lyon Mountain Corporation 2026
+; Copyright The Lyon Mountain Company 2026
 
 ; The two drives: SRCDRV and DSTDRV are 0 or 1 (A: or B:); PHYSRC and
 ; PHYDST the physical drives (the same drive on a one-drive computer).
